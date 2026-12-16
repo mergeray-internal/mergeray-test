@@ -1,0 +1,8 @@
+.frame {
+  display: flex;
+  width: 328px;
+}
+
+.content {
+  padding: 16px;
+}

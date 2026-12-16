@@ -1,0 +1,14 @@
+name: MergeRay
+on:
+  pull_request:
+    branches: [main]
+permissions: {}
+jobs:
+  review:
+    permissions:
+      id-token: write
+      contents: read
+      actions: read
+      pull-requests: write
+      checks: write
+    uses: Mergeray/review-workflow/.github/workflows/mergeray-review.yml@9d946eea8e52111278cede59d4427df5249e952f
